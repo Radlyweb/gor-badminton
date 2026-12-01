@@ -9,7 +9,7 @@ Kelompok 3 — Paralel Praktikum 1 (IPB University)
 ---
 
 ## Keselarasan dengan Fase 1 & Fase 2
-Aplikasi web dan skema SQL ini disusun **100% mengikuti rancangan konseptual Fase 1 dan rancangan logis 3NF Fase 2** (mengabaikan perbedaan jumlah lapangan/tarif pada draf Fase 3):
+Aplikasi web dan skema SQL 
 1. **9 Tabel Relasional 3NF:** `owner`, `karyawan`, `admin`, `petugas_lapangan`, `pelanggan`, `lapangan`, `pesanan`, `detail_pesanan`, dan `pembayaran`.
 2. **Ukuran Awal Basis Data:** **1 lapangan utama** (`id_lapangan = 1`, tarif **Rp 40.000/jam**) dan **5 pelanggan terdaftar**.
 3. **Satu Pesanan Banyak Detail Jadwal (`1..*`):** Satu transaksi `pesanan` dapat memuat satu atau lebih baris `detail_pesanan` dengan perhitungan `subtotal` otomatis oleh trigger.
